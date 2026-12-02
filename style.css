@@ -248,3 +248,16 @@ blockquote {
   text-transform: uppercase;
   letter-spacing: 0.05em;
 }
+
+/* ---- footer social links ---- */
+.site-footer .social-links {
+  margin-top: 0.5rem;
+}
+
+.site-footer .social-links a {
+  color: #888;
+}
+
+.site-footer .social-links a:hover {
+  color: #111;
+}
